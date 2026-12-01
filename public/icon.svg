@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="cb-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E66D0" />
+      <stop offset="100%" stop-color="#143F8A" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#cb-bg)" />
+  <circle cx="256" cy="256" r="192" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="6" stroke-dasharray="14 10" />
+  <circle cx="256" cy="256" r="160" fill="#0F2D63" fill-opacity="0.5" stroke="#FFFFFF" stroke-width="10" />
+  <!-- Classic CB100 Teardrop Tank & Frame Silhouette -->
+  <path d="M168 238 C168 202, 206 182, 258 182 C308 182, 344 202, 344 230 C344 246, 326 254, 296 254 L196 254 C178 254, 168 248, 168 238 Z" fill="#FFFFFF" />
+  <path d="M188 234 L318 234" stroke="#1B56B5" stroke-width="8" stroke-linecap="round" />
+  <!-- Cylinder Cooling Fins -->
+  <rect x="220" y="268" width="72" height="10" rx="5" fill="#93C5FD" />
+  <rect x="226" y="284" width="60" height="10" rx="5" fill="#93C5FD" />
+  <rect x="232" y="300" width="48" height="10" rx="5" fill="#93C5FD" />
+  <!-- CB100 Wordmark -->
+  <text x="256" y="356" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="44" letter-spacing="4">CB100</text>
+</svg>

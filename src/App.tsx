@@ -28,6 +28,11 @@ import {
   EngineCareChapter,
   TouringPrepChapter,
 } from './components/CB100GuideChapters';
+import {
+  OfflineIndicator,
+  PWAHeaderInstallButton,
+  PWAHomeInstallBanner,
+} from './components/PWAInstallUI';
 
 type ChapterId =
   | 'beranda'
@@ -256,13 +261,16 @@ export default function App() {
             </h1>
           </div>
 
-          <button
-            onClick={() => setSearchOpen(true)}
-            aria-label="Cari topik buku panduan Honda CB100"
-            className="min-w-[44px] min-h-[44px] flex items-center justify-center rounded-lg hover:bg-white/15 transition-colors cursor-pointer shrink-0"
-          >
-            <Search className="w-5 h-5" />
-          </button>
+          <div className="flex items-center gap-1 shrink-0">
+            <PWAHeaderInstallButton />
+            <button
+              onClick={() => setSearchOpen(true)}
+              aria-label="Cari topik buku panduan Honda CB100"
+              className="min-w-[44px] min-h-[44px] flex items-center justify-center rounded-lg hover:bg-white/15 transition-colors cursor-pointer shrink-0"
+            >
+              <Search className="w-5 h-5" />
+            </button>
+          </div>
         </div>
       </header>
 
@@ -464,6 +472,8 @@ export default function App() {
                 ))}
               </div>
             </section>
+
+            <PWAHomeInstallBanner />
           </div>
         ) : (
           <div className="max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-8">
@@ -522,6 +532,8 @@ export default function App() {
           </div>
         )}
       </main>
+
+      <OfflineIndicator />
     </div>
   );
 }
