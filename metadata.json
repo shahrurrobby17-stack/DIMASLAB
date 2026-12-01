@@ -1,0 +1,8 @@
+{
+  "name": "Panduan Otomotif",
+  "description": "Buku panduan otomotif interaktif dalam Bahasa Indonesia mencakup sistem penggerak, sasis, indikator dasbor, lokakarya bengkel, alat kerja, panduan perbaikan mandiri, dan kuis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
